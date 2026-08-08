@@ -120,7 +120,7 @@ The project is working on areas such as:
 * performance on limited hardware;
 * reliability and automated evaluations.
 
-Public downloads are not available yet.
+Preview downloads are available through the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=reflexor-app.reflexor) for VS Code and [Open VSX](https://open-vsx.org/extension/reflexor-app/reflexor) for Cursor. Review the release notes and limitations before installing.
 
 ---
 
